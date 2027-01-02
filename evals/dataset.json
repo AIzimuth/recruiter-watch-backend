@@ -1,0 +1,409 @@
+[
+  {
+    "id": "plain-frontend",
+    "text": "Frontend developer, 3 years of experience.\nBuilt a booking interface in React and TypeScript, state in Redux, unit tests in Jest. Wrote responsive CSS for mobile.",
+    "level": "Middle",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Jest",
+      "CSS"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "java-not-js",
+    "text": "Senior backend engineer, 8 years.\nDesigned payment services in Java and Spring, PostgreSQL storage, events through Kafka. Everything ships in Docker.",
+    "level": "Senior",
+    "skills": [
+      "Java",
+      "Spring",
+      "PostgreSQL",
+      "Kafka",
+      "Docker"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "js-not-java",
+    "text": "Web developer with 4 years in product teams.\nJavaScript on both sides: Vue in the browser, NodeJS and Mongo on the server.",
+    "level": "Middle",
+    "skills": [
+      "JavaScript",
+      "Vue",
+      "Node.js",
+      "MongoDB"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "negation",
+    "text": "Backend developer, 3 years.\nPython and Django services on Postgres. I have not worked with Kubernetes or AWS: a separate team handled the infrastructure.",
+    "level": "Middle",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "wants-to-learn",
+    "text": "Junior web developer, 8 months of internship.\nLanding pages with HTML, CSS and JavaScript. Next I would like to learn React and TypeScript.",
+    "level": "Junior",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "go-as-verb",
+    "text": "Developer, 4 years.\nPHP and Laravel shops on MySQL. I go to clients myself and go through requirements with them.",
+    "level": "Middle",
+    "skills": [
+      "PHP",
+      "Laravel",
+      "MySQL"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "go-language",
+    "text": "Staff engineer, 10 years in infrastructure.\nWrote high-load services in Golang with gRPC, deployed to K8s, cached in Redis. Mentored five engineers.",
+    "level": "Senior",
+    "skills": [
+      "Go",
+      "gRPC",
+      "Kubernetes",
+      "Redis"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "spring-season",
+    "text": "Graduate, spring 2025.\nUniversity projects in Python, reports in SQL. Looking for a first job.",
+    "level": "Junior",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "swift-word",
+    "text": "Frontend engineer, 3 years.\nSwift delivery is my strength: shipped a React and GraphQL storefront in JS in six weeks.",
+    "level": "Middle",
+    "skills": [
+      "JavaScript",
+      "React",
+      "GraphQL"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "ios",
+    "text": "Lead iOS developer, 9 years.\nBanking app in Swift, moved screens to SwiftUI, set up CI/CD and release process for a team of six.",
+    "level": "Senior",
+    "skills": [
+      "Swift",
+      "SwiftUI",
+      "CI/CD"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "cpp-csharp",
+    "text": "Senior developer, 11 years.\nTrading core in C++ on Linux, internal tools in C#.",
+    "level": "Senior",
+    "skills": [
+      "C++",
+      "C#",
+      "Linux"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "dotnet",
+    "text": ".NET developer, 4 years.\nASP.NET APIs in C#, hosted on Azure, MS SQL Server underneath.",
+    "level": "Middle",
+    "skills": [
+      "C#",
+      ".NET",
+      "Azure",
+      "SQL Server"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "manager-of-tech",
+    "text": "Engineering manager, 12 years in IT.\nRan a team that built React and Java products; I did not write the code. My own tools are Jira and SQL for reporting.",
+    "level": "Senior",
+    "skills": [
+      "Jira",
+      "SQL"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "data",
+    "text": "Data engineer, 3.5 years.\nPipelines in Python and pandas, scheduled by Airflow, marts in SQL.",
+    "level": "Middle",
+    "skills": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Airflow"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "ml",
+    "text": "Machine learning engineer, 7 years.\nTrained ranking models in PyTorch, Python services in Docker on Amazon Web Services.",
+    "level": "Senior",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Docker",
+      "AWS"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "qa",
+    "text": "QA automation engineer, 3 years.\nEnd-to-end suites in Playwright and TypeScript, run on every pull request in our CI/CD. API checks in Postman.",
+    "level": "Middle",
+    "skills": [
+      "Playwright",
+      "TypeScript",
+      "CI/CD",
+      "Postman"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "devops",
+    "text": "DevOps lead, 8 years.\nAWS described in Terraform, clusters on Kubernetes, Linux hosts. Automation scripts in Python.",
+    "level": "Senior",
+    "skills": [
+      "Terraform",
+      "AWS",
+      "Kubernetes",
+      "Linux",
+      "Python"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "career-change",
+    "text": "Ten years as a restaurant manager, now a junior developer.\nFinished a six-month course. Pet projects in HTML, CSS, JavaScript and React.",
+    "level": "Junior",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "express-verb",
+    "text": "Junior developer, 1 year.\nFlask app in Python with SQLite. I express ideas clearly and react calmly to criticism.",
+    "level": "Junior",
+    "skills": [
+      "Python",
+      "Flask",
+      "SQLite"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "express-framework",
+    "text": "Backend developer, 3 years.\nREST services on Node.js and Express in TypeScript with PostgreSQL.",
+    "level": "Middle",
+    "skills": [
+      "Node.js",
+      "Express",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "abandoned",
+    "text": "Android developer, 4 years.\nKotlin apps for Android. Tried Flutter for one evening and never used it at work.",
+    "level": "Middle",
+    "skills": [
+      "Kotlin",
+      "Android"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "nextjs",
+    "text": "Senior frontend developer, 7 years.\nMoved a marketplace to NextJS, React and TS, styling in Tailwind, data over GraphQL.",
+    "level": "Senior",
+    "skills": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "GraphQL"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "no-title-senior",
+    "text": "Developer since 2014, twelve years of commercial work.\nOwned the architecture of a Rails monolith in Ruby, PostgreSQL and Redis, led its split into services.",
+    "level": "Senior",
+    "skills": [
+      "Ruby",
+      "Ruby on Rails",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "sparse",
+    "text": "Student. No commercial experience.\nI know Git and basic HTML.",
+    "level": "Junior",
+    "skills": [
+      "Git",
+      "HTML"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "h-svelte",
+    "text": "Product-minded frontend dev, 4 yrs. Dashboards in Svelte + TypeScript, bundled with Vite.",
+    "level": "Middle",
+    "skills": [
+      "Svelte",
+      "TypeScript",
+      "Vite"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-elixir",
+    "text": "I have been building telecom backends since 2013. Elixir and Phoenix, Postgres for storage. Led hiring and architecture reviews.",
+    "level": "Senior",
+    "skills": [
+      "Elixir",
+      "Phoenix",
+      "PostgreSQL"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-zero-exposure",
+    "text": "Java/Spring developer, five years in banking, Oracle databases. Zero exposure to Docker so far.",
+    "level": "Middle",
+    "skills": [
+      "Java",
+      "Spring",
+      "Oracle"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-colleagues",
+    "text": "First year in testing. Autotests in Python and Selenium. Colleagues maintain the Jenkins and Terraform side.",
+    "level": "Junior",
+    "skills": [
+      "Python",
+      "Selenium"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-curious",
+    "text": "Rails engineer (Ruby, Redis), 4 years. Curious about Rust, have only read the book.",
+    "level": "Middle",
+    "skills": [
+      "Ruby",
+      "Ruby on Rails",
+      "Redis"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-snowflake",
+    "text": "Analytics engineer, 3 years: Snowflake, dbt, plenty of SQL, some Python.",
+    "level": "Middle",
+    "skills": [
+      "Snowflake",
+      "dbt",
+      "SQL",
+      "Python"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-past",
+    "text": "Firmware for medical devices, 14 years. C and C++, embedded Linux. Set technical direction for two teams.",
+    "level": "Senior",
+    "skills": [
+      "C",
+      "C++",
+      "Embedded Linux"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-recruiter",
+    "text": "HR assistant for 1 year. I screened Kotlin and Swift candidates and kept the pipeline in Excel.",
+    "level": "Junior",
+    "skills": [
+      "Excel"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-unity",
+    "text": "Game programmer. Three released titles on Unity with C#, Git for versioning, 4 years in studios.",
+    "level": "Middle",
+    "skills": [
+      "Unity",
+      "C#",
+      "Git"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-dropped",
+    "text": "Frontend, 3 years. React with JavaScript, Cypress tests. We considered Angular and dropped the idea.",
+    "level": "Middle",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Cypress"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-student-lead",
+    "text": "Student, lead of the university robotics club. Coursework in Java, Git for group projects.",
+    "level": "Junior",
+    "skills": [
+      "Java",
+      "Git"
+    ],
+    "split": "holdout"
+  },
+  {
+    "id": "h-infra",
+    "text": "Principal SRE, 12 years. GCP, k8s, Helm charts, alerts in Prometheus.",
+    "level": "Senior",
+    "skills": [
+      "GCP",
+      "Kubernetes",
+      "Helm",
+      "Prometheus"
+    ],
+    "split": "holdout"
+  }
+]

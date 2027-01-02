@@ -15,6 +15,10 @@ class CompanyResponse(BaseModel):
     website: str | None = None
     tech_stack: str | None = None
 
+class CompanyListItem(CompanyResponse):
+    avg_rating: float
+    review_count: int
+
 class CompanyDB(Base):
     __tablename__ = "companies"
 

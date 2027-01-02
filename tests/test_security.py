@@ -21,7 +21,8 @@ def test_app_refuses_weak_secrets(name, value):
     assert name in result.stderr
 
 
-def test_token_signed_with_old_secret_is_rejected(client, user):
+def test_token_signed_with_old_secret_is_rejected(client, admin, user):
+    client.post("/companies/", json=COMPANY, headers=admin)
     forged = jwt.encode({"sub": "a@example.com"}, "supersecretkey", algorithm="HS256")
     url, body = "/companies/1/reviews/", {"rating": 5}
     assert client.post(url, json=body, headers={"Authorization": f"Bearer {forged}"}).status_code == 401

@@ -4,17 +4,17 @@ from dotenv import load_dotenv
 from models.review import ReviewDB
 from fastapi import APIRouter, HTTPException, Depends
 from sqlalchemy.orm import Session
-from models.company import CompanyCreate, CompanyResponse, CompanyDB
+from models.company import CompanyCreate, CompanyListItem, CompanyResponse, CompanyDB
 from database import get_db
 from auth_utils import get_current_user, require_admin
-from matching import rank_companies
+from matching import companies_with_ratings, rank_companies
 
 load_dotenv()
 router = APIRouter(prefix="/companies", tags=["companies"])
 
-@router.get("/", response_model=list[CompanyResponse])
+@router.get("/", response_model=list[CompanyListItem])
 def get_companies(db: Session = Depends(get_db)):
-    return db.query(CompanyDB).all()
+    return companies_with_ratings(db)
 
 @router.get("/match")
 def match_companies(skills: str, db: Session = Depends(get_db)):
@@ -51,6 +51,8 @@ def delete_company(company_id: int, db: Session = Depends(get_db)):
     db_company = db.query(CompanyDB).filter(CompanyDB.id == company_id).first()
     if not db_company:
         raise HTTPException(status_code=404, detail="Company not found")
+    if db.query(ReviewDB).filter(ReviewDB.company_id == company_id).first():
+        raise HTTPException(status_code=409, detail="Company has reviews")
     db.delete(db_company)
     db.commit()
     return {"message": "Company deleted"}
@@ -70,6 +72,8 @@ def get_company_summary(company_id: int, db: Session = Depends(get_db)):
         for r in reviews
     ])
     
+    if not os.getenv("ANTHROPIC_API_KEY"):
+        raise HTTPException(status_code=503, detail="Claude summary is not configured")
     client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
     message = client.messages.create(
         model="claude-opus-4-5",

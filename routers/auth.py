@@ -2,14 +2,12 @@ from fastapi import APIRouter, HTTPException, Depends
 from sqlalchemy.orm import Session
 from models.user import UserCreate, UserResponse, UserDB
 from database import get_db
+from config import ALGORITHM, JWT_SECRET
 from jose import jwt
 from datetime import datetime, timedelta
 import bcrypt
 
 router = APIRouter(prefix="/auth", tags=["auth"])
-
-SECRET_KEY = "supersecretkey"
-ALGORITHM = "HS256"
 
 @router.post("/register", response_model=UserResponse)
 def register(user: UserCreate, db: Session = Depends(get_db)):
@@ -32,7 +30,7 @@ def login(user: UserCreate, db: Session = Depends(get_db)):
         raise HTTPException(status_code=401, detail="Invalid credentials")
     token = jwt.encode(
         {"sub": db_user.email, "exp": datetime.utcnow() + timedelta(hours=24)},
-        SECRET_KEY,
+        JWT_SECRET,
         algorithm=ALGORITHM
     )
     return {"access_token": token, "token_type": "bearer"}

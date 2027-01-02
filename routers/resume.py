@@ -3,8 +3,7 @@ from sqlalchemy.orm import Session
 from database import get_db
 from auth_utils import get_current_user
 from models.user import UserDB
-from models.company import CompanyDB
-from models.review import ReviewDB
+from matching import rank_companies
 import pdfplumber
 import anthropic
 import os
@@ -111,31 +110,7 @@ Resume:
         json_match = re.search(r'\{.*\}', clean, re.DOTALL)
         analysis = json.loads(json_match.group()) if json_match else {"raw": response_text}
 
-    skills_query = ",".join(analysis.get("skills", [])[:5])
-    companies = db.query(CompanyDB).all()
-    
-    matched = []
-    for company in companies:
-        reviews = db.query(ReviewDB).filter(ReviewDB.company_id == company.id).all()
-        avg_rating = round(sum(r.rating for r in reviews) / len(reviews), 1) if reviews else 0
-        
-        score = 0
-        if company.tech_stack:
-            company_stack = company.tech_stack.lower()
-            score = sum(1 for skill in analysis.get("skills", []) if skill.lower() in company_stack)
-        
-        if score > 0 or avg_rating > 0:
-            matched.append({
-                "id": company.id,
-                "name": company.name,
-                "industry": company.industry,
-                "tech_stack": company.tech_stack,
-                "avg_rating": avg_rating,
-                "review_count": len(reviews),
-                "skill_match": score
-            })
-
-    matched.sort(key=lambda x: (x["skill_match"], x["avg_rating"]), reverse=True)
+    matched = rank_companies(db, analysis.get("skills", []))
 
     return {
         "analysis": analysis,

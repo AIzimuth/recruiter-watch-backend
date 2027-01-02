@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 from sqlalchemy import Column, Integer, String, ForeignKey
 from database import Base
 
@@ -8,7 +8,7 @@ from database import Base
 # comment: str | None = None
 
 class ReviewCreate(BaseModel):
-    rating: int
+    rating: int = Field(ge=1, le=5)
     comment: str | None = None
 
 class ReviewResponse(BaseModel):

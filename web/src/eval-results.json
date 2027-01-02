@@ -1,0 +1,591 @@
+{
+  "runs": [
+    {
+      "name": "rules",
+      "date": "2027-01-02",
+      "holdout": {
+        "resumes": 12,
+        "precision": 0.72,
+        "recall": 0.529,
+        "f1": 0.61,
+        "level_accuracy": 0.833,
+        "failures": 0
+      },
+      "dev": {
+        "resumes": 24,
+        "precision": 0.988,
+        "recall": 1.0,
+        "f1": 0.994,
+        "level_accuracy": 0.958,
+        "failures": 0
+      },
+      "median_ms": 0.0,
+      "errors": [
+        {
+          "id": "swift-word",
+          "split": "dev",
+          "extra": [
+            "Swift"
+          ],
+          "missed": [],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "no-title-senior",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Middle",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "h-svelte",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Svelte",
+            "Vite"
+          ],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-elixir",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Elixir",
+            "Phoenix"
+          ],
+          "level": "Middle",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "h-zero-exposure",
+          "split": "holdout",
+          "extra": [
+            "Docker"
+          ],
+          "missed": [
+            "Oracle"
+          ],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-colleagues",
+          "split": "holdout",
+          "extra": [
+            "Terraform"
+          ],
+          "missed": [
+            "Selenium"
+          ],
+          "level": "Middle",
+          "expected_level": "Junior"
+        },
+        {
+          "id": "h-curious",
+          "split": "holdout",
+          "extra": [
+            "Rust"
+          ],
+          "missed": [],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-snowflake",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Snowflake",
+            "dbt"
+          ],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-past",
+          "split": "holdout",
+          "extra": [
+            "Linux"
+          ],
+          "missed": [
+            "C",
+            "Embedded Linux"
+          ],
+          "level": "Senior",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "h-recruiter",
+          "split": "holdout",
+          "extra": [
+            "Kotlin",
+            "Swift"
+          ],
+          "missed": [
+            "Excel"
+          ],
+          "level": "Junior",
+          "expected_level": "Junior"
+        },
+        {
+          "id": "h-unity",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Unity"
+          ],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-dropped",
+          "split": "holdout",
+          "extra": [
+            "Angular"
+          ],
+          "missed": [
+            "Cypress"
+          ],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-infra",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "GCP",
+            "Helm",
+            "Prometheus"
+          ],
+          "level": "Senior",
+          "expected_level": "Senior"
+        }
+      ]
+    },
+    {
+      "name": "ollama:llama3.1:8b",
+      "date": "2027-01-02",
+      "holdout": {
+        "resumes": 12,
+        "precision": 0.909,
+        "recall": 0.882,
+        "f1": 0.896,
+        "level_accuracy": 0.667,
+        "failures": 0
+      },
+      "dev": {
+        "resumes": 24,
+        "precision": 0.964,
+        "recall": 0.941,
+        "f1": 0.952,
+        "level_accuracy": 0.625,
+        "failures": 0
+      },
+      "median_ms": 2536.3,
+      "errors": [
+        {
+          "id": "plain-frontend",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "negation",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "go-as-verb",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "swift-word",
+          "split": "dev",
+          "extra": [
+            "Swift"
+          ],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "ios",
+          "split": "dev",
+          "extra": [
+            "Release process"
+          ],
+          "missed": [],
+          "level": "Senior",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "cpp-csharp",
+          "split": "dev",
+          "extra": [],
+          "missed": [
+            "C#"
+          ],
+          "level": "Senior",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "dotnet",
+          "split": "dev",
+          "extra": [
+            "MS SQL Server"
+          ],
+          "missed": [
+            "SQL Server"
+          ],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "manager-of-tech",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Middle",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "ml",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Middle",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "qa",
+          "split": "dev",
+          "extra": [],
+          "missed": [
+            "CI/CD"
+          ],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "abandoned",
+          "split": "dev",
+          "extra": [],
+          "missed": [
+            "Android"
+          ],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "no-title-senior",
+          "split": "dev",
+          "extra": [],
+          "missed": [
+            "Ruby on Rails"
+          ],
+          "level": "Middle",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "h-svelte",
+          "split": "holdout",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-elixir",
+          "split": "holdout",
+          "extra": [],
+          "missed": [],
+          "level": "Middle",
+          "expected_level": "Senior"
+        },
+        {
+          "id": "h-zero-exposure",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Oracle"
+          ],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-curious",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Ruby on Rails"
+          ],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-recruiter",
+          "split": "holdout",
+          "extra": [
+            "Kotlin",
+            "Swift"
+          ],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Junior"
+        },
+        {
+          "id": "h-unity",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Git"
+          ],
+          "level": "Middle",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-dropped",
+          "split": "holdout",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-infra",
+          "split": "holdout",
+          "extra": [
+            "Helm charts"
+          ],
+          "missed": [
+            "Helm"
+          ],
+          "level": "Senior",
+          "expected_level": "Senior"
+        }
+      ]
+    },
+    {
+      "name": "ollama:qwen3-vl:4b-instruct",
+      "date": "2027-01-02",
+      "holdout": {
+        "resumes": 12,
+        "precision": 0.938,
+        "recall": 0.882,
+        "f1": 0.909,
+        "level_accuracy": 0.5,
+        "failures": 0
+      },
+      "dev": {
+        "resumes": 24,
+        "precision": 0.974,
+        "recall": 0.882,
+        "f1": 0.926,
+        "level_accuracy": 0.583,
+        "failures": 0
+      },
+      "median_ms": 1626.7,
+      "errors": [
+        {
+          "id": "plain-frontend",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "js-not-java",
+          "split": "dev",
+          "extra": [],
+          "missed": [
+            "JavaScript"
+          ],
+          "level": "Senior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "negation",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "go-as-verb",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "swift-word",
+          "split": "dev",
+          "extra": [],
+          "missed": [
+            "JavaScript"
+          ],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "dotnet",
+          "split": "dev",
+          "extra": [
+            "MS SQL Server"
+          ],
+          "missed": [
+            "SQL Server"
+          ],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "data",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "qa",
+          "split": "dev",
+          "extra": [],
+          "missed": [
+            "CI/CD",
+            "Postman"
+          ],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "career-change",
+          "split": "dev",
+          "extra": [],
+          "missed": [
+            "CSS",
+            "HTML",
+            "JavaScript",
+            "React"
+          ],
+          "level": "Junior",
+          "expected_level": "Junior"
+        },
+        {
+          "id": "express-framework",
+          "split": "dev",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "abandoned",
+          "split": "dev",
+          "extra": [
+            "Android Development"
+          ],
+          "missed": [
+            "Android"
+          ],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-svelte",
+          "split": "holdout",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-zero-exposure",
+          "split": "holdout",
+          "extra": [
+            "Oracle databases"
+          ],
+          "missed": [
+            "Oracle"
+          ],
+          "level": "Senior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-curious",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Ruby on Rails"
+          ],
+          "level": "Senior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-snowflake",
+          "split": "holdout",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-recruiter",
+          "split": "holdout",
+          "extra": [],
+          "missed": [
+            "Excel"
+          ],
+          "level": "Junior",
+          "expected_level": "Junior"
+        },
+        {
+          "id": "h-unity",
+          "split": "holdout",
+          "extra": [],
+          "missed": [],
+          "level": "Senior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-dropped",
+          "split": "holdout",
+          "extra": [],
+          "missed": [],
+          "level": "Junior",
+          "expected_level": "Middle"
+        },
+        {
+          "id": "h-infra",
+          "split": "holdout",
+          "extra": [
+            "Helm charts"
+          ],
+          "missed": [
+            "Helm"
+          ],
+          "level": "Senior",
+          "expected_level": "Senior"
+        }
+      ]
+    }
+  ]
+}
